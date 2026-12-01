@@ -7,7 +7,7 @@
     "node": "22.x"
   },
   "scripts": {
-    "build": "node scripts/vendor.mjs",
+    "build": "node -e \"const fs=require('fs');fs.mkdirSync('public/vendor',{recursive:true});for(const f of ['xlsx/dist/xlsx.full.min.js','jspdf/dist/jspdf.umd.min.js','jspdf-autotable/dist/jspdf.plugin.autotable.min.js'])fs.copyFileSync('node_modules/'+f,'public/vendor/'+f.split('/').pop())\"",
     "dev": "npm run build && serve public -l 3000"
   },
   "dependencies": {
