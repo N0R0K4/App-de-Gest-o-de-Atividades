@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Gestão de Atividades</title>
+  <meta name="description" content="Controle de atividades, projetos, prazos e gargalos da equipe">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&display=swap">
+  <style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside aria-label="Menu principal"></aside>
+    <main>
+      <div class="top" id="top"></div>
+      <div class="view" id="view"></div>
+    </main>
+  </div>
+
+  <!-- bibliotecas copiadas de node_modules pelo build -->
+  <script src="/vendor/xlsx.full.min.js"></script>
+  <script src="/vendor/jspdf.umd.min.js"></script>
+  <script src="/vendor/jspdf.plugin.autotable.min.js"></script>
+
+  <!-- a ordem importa: extra.js inicia o app e deve ser o último -->
+  <script src="/js/core.js"></script>
+  <script src="/js/views.js"></script>
+  <script src="/js/forms.js"></script>
+  <script src="/js/extra.js"></script>
+</body>
+</html>
