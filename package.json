@@ -1,0 +1,21 @@
+{
+  "name": "gestao-atividades",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gestão e acompanhamento de atividades e projetos",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "build": "node scripts/vendor.mjs",
+    "dev": "npm run build && serve public -l 3000"
+  },
+  "dependencies": {
+    "jspdf": "4.2.1",
+    "jspdf-autotable": "5.0.8",
+    "xlsx": "0.18.5"
+  },
+  "devDependencies": {
+    "serve": "14.2.8"
+  }
+}
